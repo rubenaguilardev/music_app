@@ -1,6 +1,14 @@
+import Player from "./components/Player"
+import Sidebar from "./components/Sidebar"
+
 const App = () => {
   return (
-    <h1 className="text-2xl">music</h1>
+    <main className="h-screen bg-neutral-950">
+      <div className="h-[90%] flex">
+        <Sidebar />
+      </div>
+      <Player />
+    </main>
   )
 }
 
