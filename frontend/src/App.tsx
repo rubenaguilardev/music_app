@@ -1,3 +1,4 @@
+import Display from "./components/Display"
 import Player from "./components/Player"
 import Sidebar from "./components/Sidebar"
 
@@ -6,6 +7,7 @@ const App = () => {
     <main className="h-screen bg-neutral-950">
       <div className="h-[90%] flex">
         <Sidebar />
+        <Display />
       </div>
       <Player />
     </main>
